@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "tourbi": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["dist/server.cjs", "--mcp"]
+    }
+  }
+}

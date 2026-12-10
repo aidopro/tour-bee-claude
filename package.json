@@ -1,0 +1,34 @@
+{
+  "name": "tourbi-claude",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Claude에서 여행 일정과 상품을 투어비에 저장하는 로컬 작업실",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "vite build && node scripts/build-server.mjs",
+    "start": "node dist/server.cjs",
+    "mcp": "node dist/server.cjs --mcp",
+    "check": "tsc --noEmit",
+    "test": "node --test scripts/integration.test.mjs",
+    "bundle": "node scripts/package-desktop.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "lucide-react": "1.31.0",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "zod": "3.25.76"
+  },
+  "devDependencies": {
+    "@anthropic-ai/mcpb": "2.1.2",
+    "@types/node": "22.19.19",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "esbuild": "0.27.3",
+    "typescript": "5.9.3",
+    "vite": "8.0.13"
+  }
+}
