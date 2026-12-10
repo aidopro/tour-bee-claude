@@ -7,7 +7,7 @@ const moduleDir=resolve('node_modules','@anthropic-ai','mcpb');
 const pkg=JSON.parse(readFileSync(join(moduleDir,'package.json'),'utf8'));
 const cli=join(moduleDir,typeof pkg.bin==='string'?pkg.bin:pkg.bin.mcpb);
 const staging=mkdtempSync(join(tmpdir(),'tourbi-mcpb-'));
-const release=resolve('release','Tourbi-Claude.mcpb');
+const release=resolve('release','tour-bee-claude.mcpb');
 try{
  if(!existsSync('dist/server.cjs')||!existsSync('dist/web/index.html'))throw new Error('npm run build 명령으로 투어비를 먼저 빌드하세요.');
  mkdirSync(resolve('release'),{recursive:true});

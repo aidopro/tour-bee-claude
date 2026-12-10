@@ -1,10 +1,10 @@
 {
   "manifest_version": "0.3",
-  "name": "tourbi",
-  "display_name": "여행사 투어비",
+  "name": "tour-bee",
+  "display_name": "tour bee · 여행사 투어비",
   "version": "1.0.0",
   "description": "첨부 일정표를 상품 초안으로 저장하고 한 장 견적서를 여는 여행사 작업실",
-  "author": { "name": "Tourbi" },
+  "author": { "name": "tour bee" },
   "server": {
     "type": "node",
     "entry_point": "dist/server.cjs",

@@ -80,7 +80,7 @@ export default function Tourbi({initialProduct,initialView}:{initialProduct:stri
 
  return <div className="app-shell">
   <aside className={'sidebar'+(mobile?' mobile-open':'')}>
-   <button className="brand" aria-label="투어비 홈" onClick={()=>go('dashboard')}><span className="brand-icon"><Plane size={24}/></span><span>투어비<small>TOURBI</small></span></button>
+   <button className="brand" aria-label="투어비 홈" onClick={()=>go('dashboard')}><span className="brand-icon"><Plane size={24}/></span><span>투어비<small>tour bee</small></span></button>
    <nav aria-label="운영 메뉴">{nav.map(([p,label,Icon])=><button key={p} className={page===p?'active':''} onClick={()=>go(p)}><Icon size={19}/>{label}</button>)}</nav>
    <div className="side-footer"><div className="side-meta"><div className="side-avatar">T</div><div><strong>{workspace.company}</strong><span>{demo?'샘플 작업실':'이 컴퓨터에 저장'}</span></div></div></div>
   </aside>

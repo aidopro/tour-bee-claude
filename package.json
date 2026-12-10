@@ -1,9 +1,9 @@
 {
-  "name": "tourbi-claude",
+  "name": "tour-bee-claude",
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Claude에서 여행 일정과 상품을 투어비에 저장하는 로컬 작업실",
+  "description": "Claude에서 여행 일정과 상품을 저장하는 tour bee 작업실",
   "engines": {
     "node": ">=20"
   },

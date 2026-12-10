@@ -1,12 +1,12 @@
-# 여행사 투어비 for Claude
+# tour bee · Claude용 여행사 투어비
 
 여행사가 Claude에 올린 일정표, 이미지, PDF, 또는 상품 설명을 상품 초안으로 저장하고 A4 한 장 일정·견적서로 엽니다. 상품 편집, 예약 등록, 모객과 수납 현황을 사용자의 컴퓨터에서 관리합니다.
 
 ## Claude Desktop으로 사용
 
-[Tourbi-Claude.mcpb 설치 파일 다운로드](downloads/Tourbi-Claude.mcpb?raw=1)
+[tour-bee-claude.mcpb 설치 파일 다운로드](downloads/tour-bee-claude.mcpb?raw=1)
 
-1. Claude Desktop의 **설정 → 데스크톱 앱 → 확장 프로그램 관리 → 고급 설정 → 확장 프로그램 설치**에서 `Tourbi-Claude.mcpb`를 선택합니다.
+1. Claude Desktop의 **설정 → 데스크톱 앱 → 확장 프로그램 관리 → 고급 설정 → 확장 프로그램 설치**에서 `tour-bee-claude.mcpb`를 선택합니다.
 2. 채팅에 일정표를 첨부한 뒤 **“이 일정표를 투어비에 상품으로 저장해 줘”**라고 입력합니다.
 3. Claude가 상품을 저장하고 견적서와 편집 화면 링크를 돌려줍니다. 견적서에서 인원을 조정하거나 **PDF 저장·인쇄**를 선택할 수 있습니다.
 
@@ -22,7 +22,7 @@ npm run build
 claude
 ```
 
-이 디렉터리에서 Claude Code를 열고 프로젝트의 Tourbi MCP 연결을 허용합니다. `.mcp.json`에 로컬 서버 설정이 있습니다. 텍스트 또는 Claude가 읽을 수 있는 일정 파일을 열고 첨부 자료를 투어비에 등록하도록 요청합니다. 최신의 Desktop 지원 및 Claude Code 설정은 공식 문서를 참고하세요.
+이 디렉터리에서 Claude Code를 열고 프로젝트의 tour bee MCP 연결을 허용합니다. `.mcp.json`에 로컬 서버 설정이 있습니다. 텍스트 또는 Claude가 읽을 수 있는 일정 파일을 열고 첨부 자료를 투어비에 등록하도록 요청합니다. 최신의 Desktop 지원 및 Claude Code 설정은 공식 문서를 참고하세요.
 
 - [Claude Desktop 확장 프로그램 설치](https://support.claude.com/en/articles/10949351-getting-started-with-local-mcp-servers-on-claude-desktop)
 - [Claude Code MCP 설정](https://code.claude.com/docs/en/mcp)
@@ -48,4 +48,4 @@ npm test
 npm run bundle
 ```
 
-설치 파일은 `release/Tourbi-Claude.mcpb`에 생성됩니다. 저장된 여행 자료를 커밋하려는 작업은 별도로 확인하세요.
+설치 파일은 `release/tour-bee-claude.mcpb`에 생성됩니다. 저장된 여행 자료를 커밋하려는 작업은 별도로 확인하세요.
